@@ -1,3 +1,22 @@
+# DeftlyReach — by Deftly Solutions
+
+> **Own your audience. Control your delivery.**
+>
+> DeftlyReach is an AGPL-3.0 derivative of [listmonk](https://github.com/knadh/listmonk) (commit `1c53af73702547ed11ece6f0fa71cc7aab85772d`, originally authored by Kailash Nadh / `knadh`). All upstream copyright notices and the GNU AGPL-3.0 license are preserved intact. DeftlyReach is maintained by **Shivam Jaiswal / Deftly Solutions** and is **not** endorsed by or an official product of Kailash Nadh or Zerodha.
+>
+> See [docs/UPSTREAM_AUDIT.md](docs/UPSTREAM_AUDIT.md), [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md), [docs/AGPL_COMPLIANCE.md](docs/AGPL_COMPLIANCE.md), [docs/ATTRIBUTION.md](docs/ATTRIBUTION.md), and [docs/CONTRIBUTION_TRACKER.md](docs/CONTRIBUTION_TRACKER.md).
+
+### DeftlyReach Additions (`internal/deftly/`)
+- **Deliverability & SMTP diagnostics:** metrics summary, SMTP error classifier, provider health tracker, bounce classification & per-domain store, SPF/DKIM/DMARC validator, queue health & backoff helper.
+- **Consent & governance:** consent evidence validation, suppression enforcement, signed unsubscribe tokens, preferences, campaign approval state machine, automation loop/duplicate guard, IANA timezone schedule normalization.
+- **Template safety & diagnostics:** email HTML XSS/accessibility checks and static responsive layout scorer.
+- **Agency & security:** RBAC, cross-org isolation, security headers middleware, token-bucket rate limiter, webhook replay guard, SSRF outbound URL validator, secret-redacting audit log, SHA-256 backup manifest.
+- **Hardened Compose template:** `docker-compose.deftlyreach.yml`.
+
+---
+
+## Upstream listmonk README
+
 <a href="https://zerodha.tech"><img src="https://zerodha.tech/static/images/github-badge.svg" align="right" /></a>
 
 [![listmonk-logo](https://user-images.githubusercontent.com/547147/231084896-835dba66-2dfe-497c-ba0f-787564c0819e.png)](https://listmonk.app)
